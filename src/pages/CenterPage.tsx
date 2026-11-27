@@ -20,7 +20,7 @@ import lelan from "@/assets/lelan.jpg";
 const CenterPage = () => {
   useEffect(() => {
     applySeo({
-      title: "Le Centre Oncovita — Oncologie intégrative à Casablanca",
+      title: "Le centre Oncovita | Oncologie intégrative à Casablanca",
       description: "Découvrez le Centre Oncovita à Casablanca : espaces de soins, salles de consultation et approche intégrative de la cancérologie alliant médecine, bien-être et activité physique.",
       keywords: ["centre Oncovita", "oncologie intégrative Casablanca", "centre cancer Casablanca", "soins oncologie Maroc"],
       url: "/center",
@@ -29,7 +29,7 @@ const CenterPage = () => {
 
   const galleryImages = [
     { src: heroCenter, alt: "Accueil Oncovita", label: "Accueil" },
-    { src: consultationRoom, alt: "La Parenthèse — Salle de consultation", label: "La Parenthèse" },
+    { src: consultationRoom, alt: "La Parenthèse, salle de consultation", label: "La Parenthèse" },
     { src: salleReunion, alt: "Salle de réunion Oncovita", label: "Salle de réunion" },
     { src: terrasseOncovita, alt: "Terrasse Oncovita", label: "Terrasse" },
     { src: centerExterior, alt: "Extérieur du centre", label: "Extérieur" },
@@ -98,7 +98,7 @@ const CenterPage = () => {
               </h2>
               <p className="font-body text-muted-foreground leading-relaxed text-lg">
                 Le traitement du cancer ne doit pas se limiter à la maladie elle-même, mais prendre en compte 
-                la personne dans toute sa complexité — physique, émotionnelle et humaine. Les soins oncologiques 
+                la personne dans toute sa complexité : physique, émotionnelle et humaine. Les soins oncologiques 
                 doivent allier :
               </p>
             </div>
@@ -262,8 +262,8 @@ const CenterPage = () => {
                 </h2>
                 <p className="font-body text-muted-foreground leading-relaxed mb-4">
                   Dr Malak Rita Hajji est onco-radiothérapeute. Issue d'une famille engagée dans la lutte contre 
-                  le cancer — son père, Dr Omar Hajji, est l'un des pionniers de l'oncologie au Maroc et cofondateur 
-                  du groupe Oncorad — elle a grandi au contact de cette discipline.
+                  le cancer : son père, Dr Omar Hajji, est l'un des pionniers de l'oncologie au Maroc et cofondateur 
+                  du groupe Oncorad, elle a grandi au contact de cette discipline.
                 </p>
                 <p className="font-body text-muted-foreground leading-relaxed mb-4">
                   Cette proximité avec la cancérologie lui a permis de comprendre très tôt les enjeux médicaux, 
@@ -380,7 +380,7 @@ const CenterPage = () => {
                 Actualités & Sensibilisation
               </h2>
               <p className="font-body text-muted-foreground leading-relaxed">
-                Contenus éducatifs, regards médicaux et sensibilisation — accessibles, rassurants et toujours centrés sur le patient.
+                Contenus éducatifs, regards médicaux et sensibilisation, accessibles, rassurants et toujours centrés sur le patient.
               </p>
             </div>
           </AnimatedSection>

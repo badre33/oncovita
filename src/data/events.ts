@@ -116,11 +116,11 @@ export const events: OncovitaEvent[] = [
       },
       {
         src: roseLittoral,
-        alt: "Octobre Rose à la Clinique Le Littoral (groupe Oncorad), Casablanca — équipe soignante mobilisée pour la sensibilisation au cancer du sein",
+        alt: "Octobre Rose à la Clinique Le Littoral (groupe Oncorad), Casablanca : équipe soignante mobilisée pour la sensibilisation au cancer du sein",
       },
       {
         src: roseEntreprise3,
-        alt: "Atelier Octobre Rose en entreprise à Casablanca — collaboratrices réunies autour du dépistage du cancer du sein",
+        alt: "Atelier Octobre Rose en entreprise à Casablanca : collaboratrices réunies autour du dépistage du cancer du sein",
       },
       {
         src: roseEntreprise4,
@@ -181,7 +181,7 @@ export const events: OncovitaEvent[] = [
   },
   {
     slug: "atelier-nexia-morocco",
-    title: "Atelier de sensibilisation — Nexia Morocco",
+    title: "Atelier de sensibilisation avec Nexia Morocco",
     category: "Sensibilisation",
     date: "2025-10-20",
     location: "Centre Oncovita, Casablanca",
@@ -195,7 +195,7 @@ export const events: OncovitaEvent[] = [
       },
       {
         src: photoD,
-        alt: "Atelier Oncovita au Centre avec l'équipe féminine de Nexia Morocco — sensibilisation et dépistage",
+        alt: "Atelier Oncovita au Centre avec l'équipe féminine de Nexia Morocco : sensibilisation et dépistage",
       },
     ],
     excerpt:
@@ -211,7 +211,7 @@ export const events: OncovitaEvent[] = [
   },
   {
     slug: "curietherapie-littoral-oncorad",
-    title: "Curiethérapie pour cancer du sein — Clinique Le Littoral",
+    title: "Curiethérapie du cancer du sein à la Clinique Le Littoral",
     category: "Pratique médicale",
     date: "2025-09-10",
     location: "Clinique Le Littoral (groupe Oncorad), Casablanca",
@@ -225,7 +225,7 @@ export const events: OncovitaEvent[] = [
       },
       {
         src: curie2,
-        alt: "Bloc de curiethérapie à la Clinique Le Littoral — équipe soignante du groupe Oncorad aux côtés du Dr Malak Rita Hajji",
+        alt: "Bloc de curiethérapie à la Clinique Le Littoral : équipe soignante du groupe Oncorad aux côtés du Dr Malak Rita Hajji",
       },
       {
         src: curie3,

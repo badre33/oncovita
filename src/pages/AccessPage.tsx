@@ -42,7 +42,7 @@ const faqs = [
 const AccessPage = () => {
   useEffect(() => {
     applySeo({
-      title: "Accès & Itinéraire — Centre Oncovita Casablanca | Route d'El Jadida",
+      title: "Accès et itinéraire au centre Oncovita, route d'El Jadida à Casablanca",
       description:
         "Comment venir au Centre Oncovita à Casablanca : 401 Route d'El Jadida, Immeuble FIRST 5ᵉ étage. Itinéraire Google Maps, Waze, Apple Plans, parking et accessibilité.",
       keywords: [
@@ -56,7 +56,7 @@ const AccessPage = () => {
       ],
       url: "/acces",
       image: terrasseOncovita,
-      imageAlt: "Centre Oncovita à Casablanca — Route d'El Jadida",
+      imageAlt: "Centre Oncovita à Casablanca, route d'El Jadida",
       type: "website",
     });
 
@@ -151,17 +151,17 @@ const AccessPage = () => {
             <div className="flex flex-wrap gap-3 justify-center">
               <Button variant="hero" size="lg" asChild className="gap-2">
                 <a href={directionsLinks.google} target="_blank" rel="noopener noreferrer">
-                  <Navigation size={16} /> Itinéraire — Google Maps
+                  <Navigation size={16} /> Itinéraire Google Maps
                 </a>
               </Button>
               <Button variant="hero-outline" size="lg" asChild className="gap-2">
                 <a href={directionsLinks.waze} target="_blank" rel="noopener noreferrer">
-                  <Navigation size={16} /> Itinéraire — Waze
+                  <Navigation size={16} /> Itinéraire Waze
                 </a>
               </Button>
               <Button variant="hero-outline" size="lg" asChild className="gap-2">
                 <a href={directionsLinks.apple} target="_blank" rel="noopener noreferrer">
-                  <Navigation size={16} /> Itinéraire — Apple Plans
+                  <Navigation size={16} /> Itinéraire Apple Plans
                 </a>
               </Button>
             </div>

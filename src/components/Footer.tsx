@@ -65,7 +65,7 @@ const Footer = () => {
 
         <div className="border-t border-primary-foreground/10 mt-16 pt-8 text-center">
           <p className="text-primary-foreground/30 text-xs font-body tracking-wider">
-            © {new Date().getFullYear()} Oncovita — Centre d'Oncologie Intégrative. Tous droits réservés.
+            © {new Date().getFullYear()} Oncovita, centre d'oncologie intégrative. Tous droits réservés.
           </p>
         </div>
       </div>

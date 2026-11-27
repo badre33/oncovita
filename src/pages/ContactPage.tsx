@@ -11,7 +11,7 @@ import terrasseOncovita from "@/assets/terrasse-oncovita.jpg";
 const ContactPage = () => {
   useEffect(() => {
     applySeo({
-      title: "Contact — Centre Oncovita Casablanca | Rendez-vous & coordonnées",
+      title: "Contact et rendez-vous | Centre Oncovita Casablanca",
       description: "Contactez le Centre Oncovita à Casablanca : téléphone +212 5 22 98 07 19, email contact@oncovita.ma, 401 Route d'El Jadida. Prise de rendez-vous et informations.",
       keywords: ["contact Oncovita", "rendez-vous oncologue Casablanca", "Oncovita téléphone", "Oncovita adresse"],
       url: "/contact",
@@ -213,7 +213,7 @@ const ContactPage = () => {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Localisation Oncovita — 401 Rte d'El Jadida, Casablanca"
+                title="Localisation Oncovita, 401 Rte d'El Jadida, Casablanca"
               />
             </div>
             <div className="flex flex-wrap gap-3 justify-center">
@@ -224,7 +224,7 @@ const ContactPage = () => {
                   rel="noopener noreferrer"
                   aria-label="Itinéraire vers Oncovita avec Google Maps"
                 >
-                  <Navigation size={16} /> Itinéraire — Google Maps
+                  <Navigation size={16} /> Itinéraire Google Maps
                 </a>
               </Button>
               <Button variant="hero-outline" size="lg" asChild className="gap-2">
@@ -234,7 +234,7 @@ const ContactPage = () => {
                   rel="noopener noreferrer"
                   aria-label="Itinéraire vers Oncovita avec Waze"
                 >
-                  <Navigation size={16} /> Itinéraire — Waze
+                  <Navigation size={16} /> Itinéraire Waze
                 </a>
               </Button>
               <Button variant="hero-outline" size="lg" asChild className="gap-2">
@@ -244,7 +244,7 @@ const ContactPage = () => {
                   rel="noopener noreferrer"
                   aria-label="Itinéraire vers Oncovita avec Apple Plans"
                 >
-                  <Navigation size={16} /> Itinéraire — Apple Plans
+                  <Navigation size={16} /> Itinéraire Apple Plans
                 </a>
               </Button>
             </div>

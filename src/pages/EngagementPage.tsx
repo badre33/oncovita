@@ -13,7 +13,7 @@ const EngagementPage = () => {
   useEffect(() => {
     applySeo({
       title:
-        "Engagement & Événements Oncovita — Octobre Rose, ateliers, interventions à Casablanca",
+        "Engagement et événements Oncovita : Octobre Rose, conférences et ateliers à Casablanca",
       description:
         "Découvrez en images les actions du Dr Malak Rita Hajji et du centre Oncovita : Octobre Rose, ateliers de sensibilisation, interventions médias et rencontres au Maroc.",
       keywords: [

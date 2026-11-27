@@ -291,7 +291,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-05-08",
     readingTime: "4 min",
     metaDescription:
-      "Dépistage cancer au Maroc : pourquoi détecter tôt change tout. Cancer du sein, colorectal, col de l'utérus, prostate — comprendre et oser consulter.",
+      "Dépistage cancer au Maroc : pourquoi détecter tôt change tout. Cancer du sein, colorectal, col de l'utérus, prostate : comprendre et oser consulter.",
     keywords: [
       "dépistage cancer Maroc",
       "prévention cancer du sein",
@@ -573,7 +573,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "Une médecine rigoureuse et humaine" },
       {
         type: "p",
-        text: "Soigner autrement ne s'oppose pas à la médecine conventionnelle. Au contraire : cette approche s'appuie sur les preuves scientifiques et complète les traitements par des dimensions souvent négligées — l'écoute, l'accompagnement, la qualité de vie.",
+        text: "Soigner autrement ne s'oppose pas à la médecine conventionnelle. Au contraire : cette approche s'appuie sur les preuves scientifiques et complète les traitements par des dimensions souvent négligées : l'écoute, l'accompagnement, la qualité de vie.",
       },
       { type: "h2", text: "La conviction d'Oncovita" },
       {

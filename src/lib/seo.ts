@@ -57,7 +57,7 @@ export interface SeoOptions {
 
 const SITE_ORIGIN = "https://oncovita.ma";
 const DEFAULT_SHARE_IMAGE = "/og-image.jpg?v=oncovita";
-const DEFAULT_SHARE_IMAGE_ALT = "Logo Oncovita — Centre d'Oncologie Intégrative à Casablanca";
+const DEFAULT_SHARE_IMAGE_ALT = "Logo Oncovita, centre d'oncologie intégrative à Casablanca";
 
 const absolute = (path: string) => {
   if (/^https?:\/\//i.test(path)) return path;

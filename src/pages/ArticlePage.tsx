@@ -21,7 +21,7 @@ const ArticlePage = () => {
   useEffect(() => {
     if (!post) return;
     applySeo({
-      title: `${post.title} — Journal Oncovita`,
+      title: `${post.title} | Oncovita`,
       description: post.metaDescription,
       keywords: post.keywords,
       url: `/journal/${post.slug}`,

@@ -30,7 +30,7 @@ const NotFound = () => {
             La page que vous cherchez s'est égarée
           </h2>
           <p className="font-body text-muted-foreground leading-relaxed mb-10 text-base md:text-lg">
-            Pas d'inquiétude — il arrive parfois que les chemins se croisent autrement.
+            Pas d'inquiétude, il arrive parfois que les chemins se croisent autrement.
             Revenons ensemble vers un espace familier.
           </p>
 

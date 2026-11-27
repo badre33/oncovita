@@ -13,7 +13,7 @@ import consultationRoom from "@/assets/consultation-room.jpg";
 const Index = () => {
   useEffect(() => {
     applySeo({
-      title: "Oncovita — Centre d'Oncologie Intégrative à Casablanca",
+      title: "Oncovita | Centre d'oncologie intégrative à Casablanca",
       description: "Oncovita, centre d'oncologie intégrative à Casablanca (Route d'El Jadida). Accompagnement global des patients atteints de cancer : médecine, bien-être et activité physique.",
       keywords: ["oncologie Casablanca", "centre cancer Maroc", "oncologie intégrative", "Oncovita", "Dr Malak Rita Hajji"],
       url: "/",
@@ -108,7 +108,7 @@ const Index = () => {
               { icon: Sparkles, title: "Excellence Médicale", desc: "Une pratique oncologique rigoureuse s'appuyant sur les dernières avancées scientifiques et protocoles de traitement." },
               { icon: Heart, title: "Accompagnement Humain", desc: "Chaque patient est unique. Nous concevons des parcours de soins personnalisés avec écoute et compassion." },
               { icon: Leaf, title: "Approche Intégrative", desc: "Associer les traitements conventionnels à des pratiques complémentaires validées pour améliorer la qualité de vie." },
-              { icon: Users, title: "Vision Globale", desc: "Le patient est considéré dans sa globalité — corps, esprit et bien-être émotionnel — et non uniquement à travers sa pathologie." },
+              { icon: Users, title: "Vision Globale", desc: "Le patient est considéré dans sa globalité (corps, esprit et bien-être émotionnel) et non uniquement à travers sa pathologie." },
             ].map((item, i) => (
               <AnimatedSection key={item.title} delay={i * 150}>
                 <div className="bg-card p-8 rounded-2xl shadow-soft hover-lift text-center">
@@ -219,8 +219,8 @@ const Index = () => {
               </h2>
               <p className="font-body text-muted-foreground leading-relaxed mb-6">
                 Dr Malak Rita Hajji est onco-radiothérapeute. Issue d'une famille engagée dans la lutte 
-                contre le cancer — son père, Dr Omar Hajji, est l'un des pionniers de l'oncologie au Maroc 
-                et cofondateur du groupe Oncorad — elle a grandi au contact de cette discipline.
+                contre le cancer : son père, Dr Omar Hajji, est l'un des pionniers de l'oncologie au Maroc 
+                et cofondateur du groupe Oncorad, elle a grandi au contact de cette discipline.
               </p>
               <p className="font-body text-muted-foreground leading-relaxed mb-6">
                 Cette proximité avec la cancérologie lui a permis de comprendre très tôt les enjeux médicaux, 
@@ -271,7 +271,7 @@ const Index = () => {
               />
               <blockquote className="font-display italic text-xl md:text-2xl lg:text-3xl text-foreground leading-relaxed mb-6">
                 « Pour la première fois depuis le début de ma maladie, j'ai senti que l'on
-                prenait soin de moi entièrement — pas seulement de mon cancer. L'écoute,
+                prenait soin de moi entièrement, pas seulement de mon cancer. L'écoute,
                 la douceur du lieu, le suivi : tout participe à se sentir vivante. »
               </blockquote>
               <figcaption>

@@ -17,7 +17,7 @@ const JournalPage = () => {
   useEffect(() => {
     applySeo({
       title:
-        "Journal Oncovita — Oncologie intégrative, prévention & accompagnement à Casablanca",
+        "Journal Oncovita : oncologie intégrative, prévention et accompagnement",
       description:
         "Le Journal d'Oncovita : articles d'expertise sur l'oncologie intégrative, la prévention du cancer et l'accompagnement humain des patients à Casablanca.",
       keywords: [
