@@ -1,10 +1,11 @@
-import blogIntegrative from "@/assets/blog-integrative.jpg";
-import blogPrevention from "@/assets/blog-prevention.jpg";
-import blogWellbeing from "@/assets/blog-wellbeing.jpg";
-import blogActivity from "@/assets/blog-activity.jpg";
-import blogEmotional from "@/assets/blog-emotional.jpg";
-import blogSoignerAutrement from "@/assets/blog-soigner-autrement.jpg";
+import blogIntegrative from "@/assets/hero-center.jpg";
+import blogPrevention from "@/assets/event-octobre-rose-darzhor-5.jpg";
+import blogWellbeing from "@/assets/event-yoga-relaxation.jpeg";
+import blogActivity from "@/assets/histoire-oncovita.jpg";
+import blogEmotional from "@/assets/event-table-parole.jpeg";
+import blogSoignerAutrement from "@/assets/event-meditation-malak.jpg";
 import bureauConsultation from "@/assets/bureau-consultation.jpg";
+import conferenceSein from "@/assets/event-bourse-casablanca-2.jpg";
 
 export type BlogCategory = "Regard Médical" | "Sensibilisation" | "Accompagnement";
 
@@ -31,6 +32,85 @@ export type BlogContentBlock =
   | { type: "quote"; text: string };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "cancer-du-sein-radiotherapie",
+    title: "Cancer du sein : pourquoi la radiothérapie est souvent proposée après la chirurgie",
+    subtitle: "Son rôle, son déroulement et l'accompagnement possible pendant le traitement",
+    category: "Regard Médical",
+    image: conferenceSein,
+    imageAlt: "Présentation du Dr Malak Rita Hajji sur le dépistage précoce du cancer du sein",
+    date: "2026-11-27",
+    readingTime: "6 min",
+    metaDescription:
+      "Cancer du sein et radiothérapie à Casablanca : pourquoi elle est proposée après la chirurgie, durée, déroulement des séances, effets possibles et accompagnement à Oncovita.",
+    keywords: [
+      "cancer du sein Casablanca",
+      "radiothérapie cancer du sein",
+      "radiothérapie après tumorectomie",
+      "radiothérapie après mastectomie",
+      "effets secondaires radiothérapie sein",
+      "onco-radiothérapeute Casablanca",
+    ],
+    excerpt:
+      "Après une chirurgie du cancer du sein, une radiothérapie est souvent proposée. Voici à quoi elle sert, comment elle se déroule et comment certains effets peuvent être anticipés.",
+    content: [
+      {
+        type: "p",
+        text: "Le traitement d'un cancer du sein associe souvent plusieurs étapes : chirurgie, radiothérapie et, selon les cas, chimiothérapie, hormonothérapie ou thérapie ciblée. Chaque plan de traitement est décidé en réunion de concertation pluridisciplinaire, en fonction des caractéristiques de la tumeur et de la situation de chaque patiente.",
+      },
+      { type: "h2", text: "La radiothérapie réduit le risque que le cancer revienne dans le sein" },
+      {
+        type: "p",
+        text: "Après une chirurgie qui conserve le sein (tumorectomie), une radiothérapie du sein est généralement recommandée. Elle vise à détruire d'éventuelles cellules cancéreuses restées dans la zone opérée et diminue nettement le risque de récidive locale.",
+      },
+      {
+        type: "p",
+        text: "Après une ablation du sein (mastectomie), la radiothérapie n'est pas systématique. Elle peut être proposée selon certains critères, par exemple la taille de la tumeur ou l'atteinte des ganglions. Les ganglions proches peuvent aussi être traités lorsque c'est nécessaire.",
+      },
+      { type: "h2", text: "Le traitement dure le plus souvent de une à cinq semaines" },
+      {
+        type: "p",
+        text: "Les séances ont lieu en général du lundi au vendredi. La durée totale dépend du protocole choisi : de nombreuses patientes reçoivent aujourd'hui un traitement de trois semaines environ, parfois plus court ou plus long selon la situation. Un complément de dose sur la zone opérée, appelé « boost », peut être ajouté.",
+      },
+      {
+        type: "p",
+        text: "Dans certaines situations, une curiethérapie peut être proposée. Les rayons sont alors délivrés au plus près de la zone à traiter. Votre onco-radiothérapeute vous explique quelle technique est adaptée à votre cas.",
+      },
+      { type: "h2", text: "Une séance dure quelques minutes et ne fait pas mal" },
+      {
+        type: "ul",
+        items: [
+          "Avant les séances, un scanner de repérage permet de définir précisément la zone à traiter.",
+          "Pendant la séance, vous êtes allongée et l'appareil tourne autour de vous. L'irradiation elle-même ne dure que quelques minutes.",
+          "Les rayons ne se voient pas et ne se sentent pas.",
+          "Après une séance de radiothérapie externe, vous n'êtes pas radioactive : vous pouvez être en contact avec vos proches et vos enfants.",
+        ],
+      },
+      { type: "h2", text: "Certains effets secondaires peuvent être anticipés" },
+      {
+        type: "p",
+        text: "Les effets varient d'une patiente à l'autre. Les plus fréquents sont une rougeur de la peau du sein, comparable à un coup de soleil, et une fatigue qui peut s'installer progressivement. Le sein peut aussi être plus sensible ou légèrement gonflé. Ces effets diminuent en général dans les semaines qui suivent la fin du traitement.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Suivez les conseils de soins de peau donnés par votre équipe soignante, sans appliquer de produit sur la zone traitée sans son avis.",
+          "Portez des vêtements amples et un soutien-gorge confortable, sans armatures.",
+          "Maintenez une activité physique adaptée : elle peut aider à réduire la fatigue.",
+          "Signalez toute gêne à votre équipe : elle peut adapter la prise en charge.",
+        ],
+      },
+      { type: "h2", text: "À Oncovita, l'accompagnement complète le traitement" },
+      {
+        type: "p",
+        text: "Le Dr Malak Rita Hajji, onco-radiothérapeute, réalise les traitements de radiothérapie à la Clinique Le Littoral (groupe Oncorad). À Oncovita, les patientes peuvent bénéficier de soins de support pendant et après le traitement : activité physique adaptée, yogathérapie, méditation, soutien psychologique. Ces accompagnements viennent en complément des traitements prescrits. Ils ne les remplacent pas.",
+      },
+      {
+        type: "quote",
+        text: "Traiter la maladie est essentiel. Accompagner la personne l'est également.",
+      },
+    ],
+  },
   {
     slug: "radiotherapie-deroulement-traitement",
     title: "Radiothérapie : comment se déroule le traitement, étape par étape",
@@ -139,7 +219,7 @@ export const blogPosts: BlogPost[] = [
     subtitle: "Une approche globale du soin au service du patient",
     category: "Regard Médical",
     image: blogIntegrative,
-    imageAlt: "Oncologie intégrative à Casablanca : approche globale du cancer combinant médecine et soins de support",
+    imageAlt: "Accueil du centre Oncovita, centre d'oncologie intégrative à Casablanca",
     date: "2026-05-08",
     readingTime: "5 min",
     metaDescription:
@@ -207,7 +287,7 @@ export const blogPosts: BlogPost[] = [
     subtitle: "Sensibilisation et prévention du cancer",
     category: "Sensibilisation",
     image: blogPrevention,
-    imageAlt: "Dépistage précoce du cancer au Maroc : prévention et sensibilisation pour sauver des vies",
+    imageAlt: "Atelier de sensibilisation au dépistage du cancer du sein animé par Oncovita à Casablanca",
     date: "2026-05-08",
     readingTime: "4 min",
     metaDescription:
@@ -270,7 +350,7 @@ export const blogPosts: BlogPost[] = [
     subtitle: "Préserver l'équilibre physique et émotionnel pendant le parcours de soin",
     category: "Accompagnement",
     image: blogWellbeing,
-    imageAlt: "Bien-être du patient pendant le traitement du cancer : repos et préservation de l'énergie au quotidien",
+    imageAlt: "Séance de relaxation au centre Oncovita, pendant le parcours de traitement du cancer",
     date: "2026-05-08",
     readingTime: "5 min",
     metaDescription:
@@ -334,7 +414,7 @@ export const blogPosts: BlogPost[] = [
     subtitle: "Bouger autrement pendant et après le cancer",
     category: "Accompagnement",
     image: blogActivity,
-    imageAlt: "Activité physique adaptée en oncologie : marche douce et mouvement personnalisé pendant le cancer",
+    imageAlt: "Salle L'Élan du centre Oncovita, dédiée à l'activité physique adaptée",
     date: "2026-05-08",
     readingTime: "5 min",
     metaDescription:
@@ -397,7 +477,7 @@ export const blogPosts: BlogPost[] = [
     subtitle: "Soutenir le patient au-delà de la maladie",
     category: "Accompagnement",
     image: blogEmotional,
-    imageAlt: "Accompagnement émotionnel en oncologie : soutien psychologique et présence humaine pour les patients",
+    imageAlt: "Moment d'échange et de soutien entre patients au centre Oncovita",
     date: "2026-05-08",
     readingTime: "5 min",
     metaDescription:
@@ -456,7 +536,7 @@ export const blogPosts: BlogPost[] = [
     subtitle: "Une médecine plus humaine, plus globale, plus à l'écoute",
     category: "Regard Médical",
     image: blogSoignerAutrement,
-    imageAlt: "Soigner autrement : médecine intégrative et humaine au cœur du parcours du patient chez Oncovita",
+    imageAlt: "Séance de méditation guidée par le Dr Malak Rita Hajji au centre Oncovita",
     date: "2026-05-08",
     readingTime: "5 min",
     metaDescription:

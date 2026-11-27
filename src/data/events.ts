@@ -20,6 +20,11 @@ import shooting2 from "@/assets/event-shooting-2.jpg";
 import decorOncovita from "@/assets/event-decor-oncovita.jpg";
 import yogaRire from "@/assets/event-yoga-rire.jpg";
 import meditationMalak from "@/assets/event-meditation-malak.jpg";
+import bourse1 from "@/assets/event-bourse-casablanca-1.jpg";
+import bourse2 from "@/assets/event-bourse-casablanca-2.jpg";
+import bourse3 from "@/assets/event-bourse-casablanca-3.jpg";
+import bourse4 from "@/assets/event-bourse-casablanca-4.jpg";
+import bourse5 from "@/assets/event-bourse-casablanca-5.jpg";
 
 export type EventCategory =
   | "Sensibilisation"
@@ -52,6 +57,49 @@ export interface OncovitaEvent {
 }
 
 export const events: OncovitaEvent[] = [
+  {
+    slug: "conference-depistage-cancer-du-sein-bourse-de-casablanca",
+    title: "Dépistage précoce du cancer du sein : conférence à la Bourse de Casablanca",
+    category: "Conférence",
+    date: "2026-11-11",
+    location: "Groupe Bourse de Casablanca, Casablanca",
+    image: bourse1,
+    imageAlt:
+      "Le Dr Malak Rita Hajji présente « Dépistage précoce du cancer du sein : agir à temps » aux collaborateurs du groupe Bourse de Casablanca",
+    images: [
+      {
+        src: bourse1,
+        alt: "Le Dr Malak Rita Hajji, onco-radiothérapeute, pendant sa conférence sur le dépistage précoce du cancer du sein à la Bourse de Casablanca",
+      },
+      {
+        src: bourse2,
+        alt: "Présentation « Dépistage précoce du cancer du sein : agir à temps » par le Dr Malak Rita Hajji",
+      },
+      {
+        src: bourse3,
+        alt: "Collaborateurs du groupe Bourse de Casablanca réunis pour la conférence de sensibilisation au cancer du sein",
+      },
+      {
+        src: bourse4,
+        alt: "Accueil de la conférence de sensibilisation au cancer du sein au groupe Bourse de Casablanca",
+      },
+      {
+        src: bourse5,
+        alt: "Décor ruban rose de la conférence de sensibilisation au cancer du sein au groupe Bourse de Casablanca",
+      },
+    ],
+    excerpt:
+      "Le Dr Malak Rita Hajji est intervenue auprès des collaborateurs du groupe Bourse de Casablanca sur le dépistage précoce du cancer du sein.",
+    description:
+      "Sensibiliser au dépistage fait pleinement partie de la mission d'Oncovita. C'est dans cette démarche que le Dr Malak Rita Hajji, onco-radiothérapeute et fondatrice d'Oncovita, a animé une conférence intitulée « Dépistage précoce du cancer du sein : agir à temps » auprès des collaborateurs du groupe Bourse de Casablanca. Elle y a expliqué l'intérêt d'un diagnostic précoce, les examens de dépistage et l'importance de l'accompagnement du patient pendant et après les traitements. Un temps de questions a permis aux participants d'échanger directement avec elle. Merci au groupe Bourse de Casablanca pour son accueil et son engagement en faveur de la santé de ses équipes.",
+    highlights: [
+      "Conférence animée par le Dr Malak Rita Hajji",
+      "Dépistage précoce du cancer du sein : pourquoi et comment",
+      "Présentation de l'oncologie intégrative et des soins de support",
+      "Questions-réponses avec les collaborateurs",
+    ],
+    featured: true,
+  },
   {
     slug: "octobre-rose-2025",
     title: "Octobre Rose : sensibilisation au cancer du sein en entreprise",
@@ -101,7 +149,6 @@ export const events: OncovitaEvent[] = [
       "Partenariat avec l'association Dar Zhor",
       "Démonstrations d'autopalpation et échanges avec le Dr Malak Rita Hajji",
     ],
-    featured: true,
   },
   {
     slug: "sabahiyates-emission-tv",
