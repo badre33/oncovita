@@ -124,7 +124,9 @@ const DoctorPage = () => {
     add("ld-doctor-physician", {
       "@context": "https://schema.org",
       "@type": "Physician",
+      "@id": "https://oncovita.ma/dr-malak-rita-hajji#medecin",
       name: "Dr Malak Rita Hajji",
+      jobTitle: "Onco-radiothérapeute, fondatrice d'Oncovita",
       description:
         "Onco-radiothérapeute à Casablanca, fondatrice d'Oncovita, centre d'oncologie intégrative.",
       medicalSpecialty: "Oncologic",
@@ -138,7 +140,12 @@ const DoctorPage = () => {
         postalCode: "20000",
         addressCountry: "MA",
       },
-      geo: { "@type": "GeoCoordinates", latitude: 33.5697, longitude: -7.6322 },
+      geo: { "@type": "GeoCoordinates", latitude: 33.5527948, longitude: -7.6436479 },
+      hasMap: "https://www.google.com/maps?cid=13126018240009745648",
+      sameAs: [
+        "https://www.google.com/maps?cid=13126018240009745648",
+        "https://www.youtube.com/watch?v=heNCGUB-Cm4",
+      ],
       openingHoursSpecification: [
         {
           "@type": "OpeningHoursSpecification",
@@ -154,9 +161,15 @@ const DoctorPage = () => {
         },
       ],
       areaServed: { "@type": "City", name: "Casablanca" },
-      parentOrganization: { "@type": "MedicalClinic", name: "Oncovita", url: "https://oncovita.ma/" },
+      parentOrganization: { "@id": "https://oncovita.ma/#clinique" },
       worksFor: [
-        { "@type": "MedicalClinic", name: "Oncovita", url: "https://oncovita.ma/" },
+        {
+          "@type": "MedicalClinic",
+          "@id": "https://oncovita.ma/#clinique",
+          name: "Oncovita",
+          url: "https://oncovita.ma/",
+          sameAs: ["https://www.google.com/maps?cid=8005262096987155602"],
+        },
         { "@type": "MedicalClinic", name: "Clinique Le Littoral" },
       ],
       alumniOf: [

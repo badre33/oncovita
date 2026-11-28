@@ -27,8 +27,8 @@
     <!-- Géolocalisation -->
     <meta name="geo.region" content="MA-CAS" />
     <meta name="geo.placename" content="Casablanca" />
-    <meta name="geo.position" content="33.5697;-7.6322" />
-    <meta name="ICBM" content="33.5697, -7.6322" />
+    <meta name="geo.position" content="33.5527948;-7.6436479" />
+    <meta name="ICBM" content="33.5527948, -7.6436479" />
 
     <!-- Open Graph -->
     
@@ -47,7 +47,9 @@
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
+      "@id": "https://oncovita.ma/#clinique",
       "name": "Oncovita",
+      "alternateName": "Oncovita, centre d'oncologie intégrative du Dr Malak Rita Hajji",
       "description": "Centre d'oncologie intégrative à Casablanca dédié à l'accompagnement global des patients atteints de cancer.",
       "url": "https://oncovita.ma/",
       "telephone": "+212522980719",
@@ -63,8 +65,8 @@
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 33.5697,
-        "longitude": -7.6322
+        "latitude": 33.5527948,
+        "longitude": -7.6436479
       },
       "openingHoursSpecification": [
         {
@@ -80,7 +82,18 @@
           "closes": "17:30"
         }
       ],
+      "hasMap": "https://www.google.com/maps?cid=8005262096987155602",
+      "founder": { "@id": "https://oncovita.ma/dr-malak-rita-hajji#medecin" },
+      "employee": {
+        "@type": "Physician",
+        "@id": "https://oncovita.ma/dr-malak-rita-hajji#medecin",
+        "name": "Dr Malak Rita Hajji",
+        "jobTitle": "Onco-radiothérapeute, fondatrice d'Oncovita",
+        "url": "https://oncovita.ma/dr-malak-rita-hajji",
+        "sameAs": ["https://www.google.com/maps?cid=13126018240009745648"]
+      },
       "sameAs": [
+        "https://www.google.com/maps?cid=8005262096987155602",
         "https://www.instagram.com/oncovita_/",
         "https://www.linkedin.com/company/oncovita-ma",
         "https://web.facebook.com/profile.php?id=61592007386150"

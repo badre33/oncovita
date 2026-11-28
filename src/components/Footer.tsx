@@ -59,6 +59,22 @@ const Footer = () => {
                 <MapPin size={16} className="mt-0.5 shrink-0" />
                 5ème étage, Immeuble FIRST, 401 Rte d'El Jadida, Casablanca 20000
               </a>
+              <a
+                href="https://www.google.com/maps?cid=8005262096987155602"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-foreground/50 hover:text-primary-foreground transition-colors text-sm font-body pl-7"
+              >
+                Oncovita sur Google Maps
+              </a>
+              <a
+                href="https://www.google.com/maps?cid=13126018240009745648"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-foreground/50 hover:text-primary-foreground transition-colors text-sm font-body pl-7"
+              >
+                Dr Malak Rita Hajji sur Google Maps
+              </a>
             </div>
           </div>
         </div>
