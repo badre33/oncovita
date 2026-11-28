@@ -26,6 +26,14 @@ const faqs = [
     a: "Vous pouvez appeler le centre Oncovita au 05 22 98 07 19 ou écrire sur WhatsApp depuis le site. L'équipe vous indiquera les prochaines disponibilités.",
   },
   {
+    q: "Où se déroulent les séances de radiothérapie du Dr Malak Rita Hajji ?",
+    a: "Les séances de radiothérapie du Dr Malak Rita Hajji ont lieu à la Clinique Le Littoral, à Casablanca. Pour une consultation avec elle, contactez le centre Oncovita.",
+  },
+  {
+    q: "Quels documents apporter à une première consultation d’oncologie ?",
+    a: "Si vous les avez, apportez vos comptes rendus médicaux, vos résultats d’analyses et d’imagerie, ainsi que la liste de vos traitements en cours. Vous pouvez appeler Oncovita au 05 22 98 07 19 pour savoir quels documents préparer.",
+  },
+  {
     q: "Comment se déroule la première consultation ?",
     a: "La première consultation a lieu dans la salle La Parenthèse. Elle permet d'écouter l'histoire du patient, d'analyser les examens et le dossier médical, d'établir un diagnostic ou une stratégie thérapeutique et d'expliquer les différentes options de traitement.",
   },
