@@ -55,11 +55,21 @@ const EngagementPage = () => {
           },
           image: `https://oncovita.ma${ev.image}`,
           description: ev.excerpt,
-          organizer: {
-            "@type": "Organization",
-            name: "Oncovita",
-            url: "https://oncovita.ma",
-          },
+          organizer: { "@id": "https://oncovita.ma/#clinique" },
+          performer: { "@id": "https://oncovita.ma/dr-malak-rita-hajji#medecin" },
+          ...(ev.video
+            ? {
+                subjectOf: {
+                  "@type": "VideoObject",
+                  name: ev.video.title,
+                  description: ev.excerpt,
+                  thumbnailUrl: `https://oncovita.ma${ev.video.poster}`,
+                  contentUrl: `https://oncovita.ma${ev.video.src}`,
+                  uploadDate: ev.date,
+                  duration: ev.video.duration,
+                },
+              }
+            : {}),
         },
       })),
     });
@@ -107,6 +117,17 @@ const EngagementPage = () => {
                   className="mb-5 md:mb-7 break-inside-avoid bg-card rounded-2xl overflow-hidden shadow-soft hover-lift"
                 >
                   <div className="flex flex-col">
+                    {ev.video && (
+                      <video
+                        src={ev.video.src}
+                        poster={ev.video.poster}
+                        controls
+                        playsInline
+                        preload="none"
+                        className="w-full h-auto block bg-black aspect-video"
+                        aria-label={ev.video.title}
+                      />
+                    )}
                     {imgs.map((im, j) => (
                       <img
                         key={j}

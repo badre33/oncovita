@@ -20,6 +20,9 @@ import shooting2 from "@/assets/event-shooting-2.jpg";
 import decorOncovita from "@/assets/event-decor-oncovita.jpg";
 import yogaRire from "@/assets/event-yoga-rire.jpg";
 import meditationMalak from "@/assets/event-meditation-malak.jpg";
+import dell1 from "@/assets/event-dell-novembre-bleu-1.jpg";
+import dell2 from "@/assets/event-dell-novembre-bleu-2.jpg";
+import dell4 from "@/assets/event-dell-novembre-bleu-4.jpg";
 import bourse1 from "@/assets/event-bourse-casablanca-1.jpg";
 import bourse2 from "@/assets/event-bourse-casablanca-2.jpg";
 import bourse3 from "@/assets/event-bourse-casablanca-3.jpg";
@@ -54,9 +57,42 @@ export interface OncovitaEvent {
   description: string;
   highlights?: string[];
   featured?: boolean;
+  video?: { src: string; poster: string; duration: string; title: string };
 }
 
 export const events: OncovitaEvent[] = [
+  {
+    slug: "conference-novembre-bleu-dell-technologies",
+    title: "Novembre bleu : conférence sur le cancer de la prostate chez Dell Technologies",
+    category: "Conférence",
+    date: "2026-11-26",
+    location: "Dell Technologies, Casablanca",
+    image: dell1,
+    imageAlt:
+      "Le Dr Malak Rita Hajji, onco-radiothérapeute, pendant sa conférence Novembre bleu chez Dell Technologies",
+    images: [
+      { src: dell1, alt: "Le Dr Malak Rita Hajji, onco-radiothérapeute, pendant sa conférence Novembre bleu chez Dell Technologies" },
+      { src: dell2, alt: "Collaborateurs de Dell Technologies réunis pour la conférence Novembre bleu du Dr Malak Rita Hajji" },
+      { src: dell4, alt: "Photo de groupe avec les équipes de Dell Technologies après la conférence Novembre bleu" },
+    ],
+    excerpt:
+      "Pour Novembre bleu, le Dr Malak Rita Hajji est intervenue chez Dell Technologies sur la santé des hommes et le cancer de la prostate.",
+    description:
+      "Pour Novembre bleu, le mois de sensibilisation à la santé des hommes, le Dr Malak Rita Hajji, onco-radiothérapeute et fondatrice d'Oncovita, est intervenue chez Dell Technologies sur le cancer de la prostate. Son objectif : ne pas banaliser, mais vulgariser, pour lever les tabous autour de cette maladie. Au début, le cancer de la prostate ne donne souvent aucun symptôme. Le dépistage se discute avec son médecin dès 50 ans, et dès 45 ans en cas d'antécédents familiaux. Le PSA est une simple prise de sang. Merci à Dell Technologies pour son accueil et à tous les participants pour leurs questions.",
+    highlights: [
+      "Conférence animée par le Dr Malak Rita Hajji",
+      "Cancer de la prostate : comprendre, repérer tôt, en parler",
+      "Le dépistage se discute dès 50 ans, dès 45 ans en cas d'antécédents familiaux",
+      "Questions-réponses avec les collaborateurs",
+    ],
+    featured: true,
+    video: {
+      src: "/videos/conference-dell.mp4",
+      poster: "/videos/conference-dell.jpg",
+      duration: "PT1M21S",
+      title: "Novembre bleu chez Dell Technologies : le Dr Malak Rita Hajji parle du cancer de la prostate",
+    },
+  },
   {
     slug: "conference-depistage-cancer-du-sein-bourse-de-casablanca",
     title: "Dépistage précoce du cancer du sein : conférence à la Bourse de Casablanca",
@@ -98,7 +134,12 @@ export const events: OncovitaEvent[] = [
       "Présentation de l'oncologie intégrative et des soins de support",
       "Questions-réponses avec les collaborateurs",
     ],
-    featured: true,
+    video: {
+      src: "/videos/conference-bourse.mp4",
+      poster: "/videos/conference-bourse.jpg",
+      duration: "PT1M10S",
+      title: "Dépistage précoce du cancer du sein : le Dr Malak Rita Hajji à la Bourse de Casablanca",
+    },
   },
   {
     slug: "octobre-rose-2025",

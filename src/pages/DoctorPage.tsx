@@ -375,6 +375,29 @@ const DoctorPage = () => {
                 </li>
               ))}
             </ul>
+            <h3 className="font-display text-2xl text-foreground mt-12 mb-6">Conférences en entreprise</h3>
+            <ul className="space-y-4">
+              {[
+                {
+                  media: "Dell Technologies · Novembre bleu 2026",
+                  title: "Cancer de la prostate : comprendre, repérer tôt, en parler",
+                },
+                {
+                  media: "Groupe Bourse de Casablanca · Octobre Rose 2026",
+                  title: "Dépistage précoce du cancer du sein : agir à temps",
+                },
+              ].map((c) => (
+                <li key={c.media}>
+                  <Link
+                    to="/engagement"
+                    className="block bg-card rounded-2xl shadow-soft p-5 hover:shadow-card transition-shadow"
+                  >
+                    <span className="font-body text-xs tracking-[0.2em] uppercase text-primary">{c.media}</span>
+                    <span className="block font-body text-foreground leading-relaxed mt-1">{c.title}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </AnimatedSection>
         </div>
       </section>

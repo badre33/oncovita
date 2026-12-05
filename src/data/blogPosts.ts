@@ -6,6 +6,7 @@ import blogEmotional from "@/assets/event-table-parole.jpeg";
 import blogSoignerAutrement from "@/assets/event-meditation-malak.jpg";
 import bureauConsultation from "@/assets/bureau-consultation.jpg";
 import conferenceSein from "@/assets/event-bourse-casablanca-2.jpg";
+import conferenceProstate from "@/assets/event-dell-novembre-bleu-1.jpg";
 
 export type BlogCategory = "Regard Médical" | "Sensibilisation" | "Accompagnement";
 
@@ -32,6 +33,82 @@ export type BlogContentBlock =
   | { type: "quote"; text: string };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "cancer-de-la-prostate-depistage",
+    title: "Cancer de la prostate : à quel âge en parler à son médecin",
+    subtitle: "Un cancer souvent silencieux au début, que l'on peut repérer tôt",
+    category: "Prévention",
+    image: conferenceProstate,
+    imageAlt: "Le Dr Malak Rita Hajji, onco-radiothérapeute, pendant une conférence sur le cancer de la prostate",
+    date: "2026-12-05",
+    readingTime: "5 min",
+    metaDescription:
+      "Cancer de la prostate au Maroc : à quel âge parler du dépistage, le rôle du PSA, les signes qui doivent faire consulter et les traitements possibles. Oncovita, Casablanca.",
+    keywords: [
+      "cancer de la prostate Maroc",
+      "dépistage cancer de la prostate",
+      "PSA prostate",
+      "radiothérapie prostate Casablanca",
+      "Novembre bleu",
+      "onco-radiothérapeute Casablanca",
+    ],
+    excerpt:
+      "Au début, le cancer de la prostate ne donne souvent aucun symptôme. Le dépistage se discute avec son médecin dès 50 ans, et plus tôt en cas d'antécédents familiaux.",
+    content: [
+      {
+        type: "p",
+        text: "Le cancer de la prostate est le deuxième cancer le plus fréquent chez l'homme au Maroc, après le cancer du poumon. Selon le Centre international de recherche sur le cancer (CIRC, OMS), on compte environ 3 500 nouveaux cas chaque année, soit à peu près un cancer sur six chez l'homme.",
+      },
+      { type: "h2", text: "Au début, il ne donne souvent aucun symptôme" },
+      {
+        type: "p",
+        text: "La prostate est une petite glande située sous la vessie, autour de l'urètre. Quand un cancer s'y développe, il reste souvent silencieux pendant longtemps : les signes urinaires apparaissent plutôt à un stade avancé. C'est pour cette raison qu'il est utile d'en parler avec son médecin avant d'avoir des symptômes.",
+      },
+      {
+        type: "p",
+        text: "Le risque augmente avec l'âge, surtout après 60 ans. Les antécédents familiaux (un père ou un frère atteint) et certaines mutations génétiques, comme BRCA2, l'augmentent aussi.",
+      },
+      { type: "h2", text: "Le dépistage se discute dès 50 ans, plus tôt en cas de risque" },
+      {
+        type: "ul",
+        items: [
+          "Dès 50 ans pour tous les hommes : en parler avec son médecin.",
+          "Dès 45 ans en cas d'antécédents familiaux.",
+          "Plus tôt encore en cas de mutation BRCA2 connue, selon l'avis du médecin.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Le dépistage repose sur le dosage du PSA, une simple prise de sang. Un résultat ne se lit jamais seul : le médecin le replace dans l'âge, les antécédents et son évolution dans le temps, puis décide avec le patient de la suite à donner.",
+      },
+      { type: "h2", text: "Certains signes doivent faire consulter sans attendre" },
+      {
+        type: "ul",
+        items: [
+          "Des troubles urinaires qui persistent.",
+          "Du sang dans les urines ou dans le sperme.",
+          "Une gêne ou une douleur en urinant.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Le plus souvent, ces signes ont une cause bénigne. Mais seul un médecin peut le confirmer : on consulte, on n'attend pas que ça passe.",
+      },
+      { type: "h2", text: "Détecté tôt, il se soigne généralement mieux" },
+      {
+        type: "p",
+        text: "Selon le stade et le profil du patient, plusieurs options existent : une surveillance active pour certaines formes peu agressives, la chirurgie, la radiothérapie, parfois associée à une hormonothérapie. Le choix se fait en réunion de concertation pluridisciplinaire, puis avec le patient.",
+      },
+      {
+        type: "p",
+        text: "Le Dr Malak Rita Hajji, onco-radiothérapeute et fondatrice d'Oncovita, réalise les traitements de radiothérapie à la Clinique Le Littoral (groupe Oncorad). À Oncovita, les patients peuvent être accompagnés pendant et après le traitement : activité physique adaptée, soutien psychologique, soins de support, toujours en complément des traitements prescrits.",
+      },
+      {
+        type: "quote",
+        text: "Savoir de quoi il s'agit, pour ne plus en avoir peur.",
+      },
+    ],
+  },
   {
     slug: "cancer-du-sein-radiotherapie",
     title: "Cancer du sein : pourquoi la radiothérapie est souvent proposée après la chirurgie",
