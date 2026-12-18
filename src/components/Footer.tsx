@@ -65,15 +65,7 @@ const Footer = () => {
                 rel="noopener noreferrer"
                 className="text-primary-foreground/50 hover:text-primary-foreground transition-colors text-sm font-body pl-7"
               >
-                Oncovita sur Google Maps
-              </a>
-              <a
-                href="https://www.google.com/maps?cid=13126018240009745648"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary-foreground/50 hover:text-primary-foreground transition-colors text-sm font-body pl-7"
-              >
-                Dr Malak Rita Hajji sur Google Maps
+                Oncovita – Dr Malak Rita Hajji sur Google Maps
               </a>
             </div>
           </div>

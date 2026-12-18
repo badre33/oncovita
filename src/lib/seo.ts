@@ -1,3 +1,5 @@
+import { identifyPage, languages, localizedPaths } from "./localization";
+
 // Lightweight SEO meta tag helper for client-side updates.
 // Manages title, description, keywords, canonical, Open Graph and Twitter Card.
 
@@ -61,13 +63,7 @@ const DEFAULT_SHARE_IMAGE_ALT = "Logo Oncovita, centre d'oncologie intégrative 
 
 const absolute = (path: string) => {
   if (/^https?:\/\//i.test(path)) return path;
-  const origin =
-    typeof window !== "undefined" && window.location?.origin
-      ? window.location.origin
-      : SITE_ORIGIN;
-  // Prefer production origin for crawlers when available
-  const base = origin.includes("oncovita.ma") ? SITE_ORIGIN : origin;
-  return `${base}${path.startsWith("/") ? "" : "/"}${path}`;
+  return `${SITE_ORIGIN}${path.startsWith("/") ? "" : "/"}${path}`;
 };
 
 export const applySeo = (opts: SeoOptions) => {
@@ -85,9 +81,24 @@ export const applySeo = (opts: SeoOptions) => {
   document.title = title;
   setName("description", description);
   if (keywords?.length) setName("keywords", keywords.join(", "));
+  else document.head.querySelector('meta[name="keywords"]')?.remove();
 
   const canonical = url ? absolute(url) : undefined;
   if (canonical) setCanonical(canonical);
+  const page = canonical ? identifyPage(new URL(canonical).pathname) : undefined;
+  document.documentElement.lang = page?.language.hreflang ?? "fr";
+  document.documentElement.dir = page?.language.dir ?? "ltr";
+  document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach(link => link.remove());
+  if (page) {
+    const alternatives = languages.map(language => ({ hreflang: language.hreflang, path: localizedPaths[language.code][page.kind] }));
+    for (const alternative of [...alternatives, { hreflang: "x-default", path: localizedPaths.fr[page.kind] }]) {
+      const link = document.createElement("link");
+      link.rel = "alternate";
+      link.hreflang = alternative.hreflang;
+      link.href = absolute(alternative.path);
+      document.head.appendChild(link);
+    }
+  }
 
   // Open Graph
   setProperty("og:title", title);

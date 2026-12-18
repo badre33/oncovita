@@ -12,6 +12,8 @@ import AccessPage from "./pages/AccessPage.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import DoctorPage from "./pages/DoctorPage.tsx";
 import SupportCarePage from "./pages/SupportCarePage.tsx";
+import LocalizedPage from "./pages/LocalizedPage";
+import { languages, localizedPaths, pageKinds } from "./lib/localization";
 import ScrollToTop from "./components/ScrollToTop";
 
 const queryClient = new QueryClient();
@@ -32,6 +34,9 @@ const App = () => (
           <Route path="/acces" element={<AccessPage />} />
           <Route path="/dr-malak-rita-hajji" element={<DoctorPage />} />
           <Route path="/soins-de-support" element={<SupportCarePage />} />
+          {languages.filter(language => language.code !== "fr").flatMap(language =>
+            pageKinds.map(kind => <Route key={localizedPaths[language.code][kind]} path={localizedPaths[language.code][kind]} element={<LocalizedPage locale={language.code as "ar" | "darija" | "en" | "es"} kind={kind} />} />)
+          )}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

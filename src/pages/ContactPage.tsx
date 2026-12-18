@@ -1,11 +1,9 @@
 import { useEffect } from "react";
 import { applySeo } from "@/lib/seo";
-import { useState } from "react";
-import { Mail, Phone, MapPin, Send, Instagram, Linkedin, Facebook, Clock, Navigation } from "lucide-react";
+import { Mail, Phone, MapPin, MessageCircle, Instagram, Linkedin, Facebook, Clock, Navigation } from "lucide-react";
 import Layout from "@/components/Layout";
 import AnimatedSection from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
-import { toast } from "sonner";
 import terrasseOncovita from "@/assets/terrasse-oncovita.jpg";
 
 const ContactPage = () => {
@@ -17,23 +15,6 @@ const ContactPage = () => {
       url: "/contact",
     });
   }, []);
-
-  const [formData, setFormData] = useState({ name: "", email: "", phone: "", message: "" });
-  const [sending, setSending] = useState(false);
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!formData.name.trim() || !formData.email.trim() || !formData.message.trim()) {
-      toast.error("Veuillez remplir tous les champs obligatoires.");
-      return;
-    }
-    setSending(true);
-    setTimeout(() => {
-      toast.success("Merci pour votre message. Notre équipe vous répondra dans les meilleurs délais.");
-      setFormData({ name: "", email: "", phone: "", message: "" });
-      setSending(false);
-    }, 1500);
-  };
 
   return (
     <Layout>
@@ -64,69 +45,16 @@ const ContactPage = () => {
             {/* Formulaire */}
             <div className="lg:col-span-3">
               <AnimatedSection>
-                <h2 className="font-display text-2xl md:text-3xl text-foreground mb-8">Envoyez-nous un message</h2>
-                <form onSubmit={handleSubmit} className="space-y-6">
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div>
-                      <label className="font-body text-xs tracking-widest uppercase text-muted-foreground mb-2 block">
-                        Nom Complet *
-                      </label>
-                      <input
-                        type="text"
-                        value={formData.name}
-                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full px-5 py-3.5 rounded-xl bg-secondary border border-border font-body text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all"
-                        placeholder="Votre nom"
-                        maxLength={100}
-                        required
-                      />
-                    </div>
-                    <div>
-                      <label className="font-body text-xs tracking-widest uppercase text-muted-foreground mb-2 block">
-                        Email *
-                      </label>
-                      <input
-                        type="email"
-                        value={formData.email}
-                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        className="w-full px-5 py-3.5 rounded-xl bg-secondary border border-border font-body text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all"
-                        placeholder="votre@email.com"
-                        maxLength={255}
-                        required
-                      />
-                    </div>
-                  </div>
-                  <div>
-                    <label className="font-body text-xs tracking-widest uppercase text-muted-foreground mb-2 block">
-                      Téléphone
-                    </label>
-                    <input
-                      type="tel"
-                      value={formData.phone}
-                      onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      className="w-full px-5 py-3.5 rounded-xl bg-secondary border border-border font-body text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all"
-                      placeholder="+212 6 00 00 00 00"
-                      maxLength={20}
-                    />
-                  </div>
-                  <div>
-                    <label className="font-body text-xs tracking-widest uppercase text-muted-foreground mb-2 block">
-                      Message *
-                    </label>
-                    <textarea
-                      value={formData.message}
-                      onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      rows={5}
-                      className="w-full px-5 py-3.5 rounded-xl bg-secondary border border-border font-body text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all resize-none"
-                      placeholder="Comment pouvons-nous vous aider ?"
-                      maxLength={1000}
-                      required
-                    />
-                  </div>
-                  <Button type="submit" variant="hero" size="lg" disabled={sending} className="gap-2">
-                    {sending ? "Envoi en cours..." : "Envoyer"} <Send size={16} />
+                <h2 className="font-display text-2xl md:text-3xl text-foreground mb-6">Prendre rendez-vous</h2>
+                <p className="font-body text-muted-foreground leading-relaxed mb-8">Contactez directement l'équipe Oncovita pour connaître les disponibilités d'une consultation d'oncologie ou des soins de support.</p>
+                <div className="flex flex-wrap gap-4">
+                  <Button variant="hero" size="lg" asChild>
+                    <a href="tel:+212522980719"><Phone size={16} /> Appeler le centre</a>
                   </Button>
-                </form>
+                  <Button variant="outline" size="lg" asChild>
+                    <a href="https://wa.me/212669337548?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20chez%20Oncovita." target="_blank" rel="noopener noreferrer"><MessageCircle size={16} /> Écrire sur WhatsApp</a>
+                  </Button>
+                </div>
               </AnimatedSection>
             </div>
 

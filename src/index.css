@@ -161,3 +161,8 @@ html {
 ::-webkit-scrollbar-thumb:hover {
   background: hsl(var(--primary) / 0.5);
 }
+
+/* Preserve readable Arabic-script typography for Arabic and Moroccan Darija. */
+[dir="rtl"] .font-display, [dir="rtl"] .font-body, [dir="rtl"] {
+  font-family: Tahoma, Arial, sans-serif;
+}

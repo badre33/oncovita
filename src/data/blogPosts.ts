@@ -8,7 +8,7 @@ import bureauConsultation from "@/assets/bureau-consultation.jpg";
 import conferenceSein from "@/assets/event-bourse-casablanca-2.jpg";
 import conferenceProstate from "@/assets/event-dell-novembre-bleu-1.jpg";
 
-export type BlogCategory = "Regard Médical" | "Sensibilisation" | "Accompagnement";
+export type BlogCategory = "Regard Médical" | "Sensibilisation" | "Accompagnement" | "Prévention";
 
 export interface BlogPost {
   slug: string;

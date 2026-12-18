@@ -28,7 +28,7 @@ const Index = () => {
           <img src={heroImage} alt="Intérieur du centre Oncovita" className="w-full h-full object-cover" loading="eager" />
           <div className="absolute inset-0 bg-gradient-to-r from-foreground/95 via-foreground/80 to-foreground/50 md:from-foreground/90 md:via-foreground/75 md:to-foreground/40" />
         </div>
-        <div className="relative container-oncovita px-5 md:px-6 lg:px-20 py-16 md:py-20">
+        <div className="relative container-oncovita w-full px-5 md:px-6 lg:px-20 py-16 md:py-20">
           <div className="max-w-2xl">
             <AnimatedSection>
               <h1 className="font-body text-xs tracking-[0.3em] uppercase text-teal-light mb-6">
@@ -48,8 +48,8 @@ const Index = () => {
             </AnimatedSection>
             <AnimatedSection delay={600}>
               <div className="flex flex-wrap gap-4">
-                <Button variant="hero" size="lg" asChild>
-                  <Link to="/center">Découvrir le Centre</Link>
+                <Button variant="hero" size="lg" className="max-w-full whitespace-normal text-center h-auto min-h-11 py-3" asChild>
+                  <Link to="/dr-malak-rita-hajji">Consultation d’oncologie</Link>
                 </Button>
                 <Button variant="hero-outline" size="lg" className="border-primary-foreground/40 text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground" asChild>
                   <Link to="/contact">Nous Contacter</Link>
@@ -325,7 +325,7 @@ const Index = () => {
               Notre équipe est dédiée à vous offrir l'attention et les soins que vous méritez.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
-              <Button variant="hero" size="xl" asChild>
+              <Button variant="hero" size="xl" className="max-w-full px-5 sm:px-12 whitespace-normal text-center" asChild>
                 <Link to="/contact">Contacter le Centre</Link>
               </Button>
             </div>

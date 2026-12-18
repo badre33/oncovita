@@ -9,6 +9,7 @@ import { applySeo } from "@/lib/seo";
 
 const categoryStyles: Record<string, string> = {
   "Regard Médical": "bg-primary/10 text-primary",
+  Prévention: "bg-accent/10 text-accent",
   Sensibilisation: "bg-accent/10 text-accent",
   Accompagnement: "bg-[hsl(var(--teal-light))] text-foreground",
 };

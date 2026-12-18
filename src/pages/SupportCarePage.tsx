@@ -53,6 +53,18 @@ const soins = [
     alt: "Espace L'Échappée Belle du centre Oncovita, dédié au ressourcement",
     text: "Quand les mots sont difficiles à trouver, la musique et la création peuvent offrir une autre façon d'exprimer ses émotions. Ces ateliers ont lieu dans l'espace L'Échappée Belle, dédié au ressourcement et à l'écoute.",
   },
+  {
+    title: "Nutrition et accompagnement des proches",
+    image: tableParole,
+    alt: "Espace d’échange au centre Oncovita",
+    text: "L’accompagnement nutritionnel et le soutien des proches font partie de l’approche intégrative du centre. L’équipe présente les possibilités adaptées à la situation de chaque personne.",
+  },
+  {
+    title: "Bains sonores et relaxation",
+    image: echappeeBelle,
+    alt: "Espace de ressourcement Oncovita",
+    text: "Des séances de relaxation sonore complètent les pratiques proposées par le centre. Les modalités de participation peuvent être précisées auprès de l’équipe Oncovita.",
+  },
 ];
 
 const faqs = [
@@ -83,7 +95,7 @@ const SupportCarePage = () => {
     applySeo({
       title: "Soins de support à Casablanca : accompagnement pendant un cancer | Oncovita",
       description:
-        "Soins de support à Casablanca : activité physique adaptée, yogathérapie, méditation, sophrologie, soutien psychologique, en complément des traitements du cancer. Centre Oncovita.",
+        "Soins de support à Casablanca : activité physique adaptée, yogathérapie, méditation, sophrologie, soutien psychologique, nutrition, accompagnement des aidants, en complément des traitements du cancer. Centre Oncovita.",
       keywords: [
         "soins de support Casablanca",
         "soins de support cancer Maroc",

@@ -1,7 +1,7 @@
 // Pré-rendu statique des pages après `vite build`.
 // Google voit ainsi le contenu de chaque page dans le HTML, sans exécuter le JavaScript.
-// Les routes sont lues dans public/sitemap.xml. En cas d'échec (navigateur absent, etc.),
-// le script n'interrompt jamais le build : le site reste en mode SPA classique.
+// Les routes sont lues dans public/sitemap.xml. Un échec interrompt le build
+// pour empêcher la publication de pages SEO sans contenu pré-rendu.
 
 import { createServer } from "node:http";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
@@ -45,7 +45,7 @@ const loadChromium = async () => {
   try {
     return await chromium.launch();
   } catch {
-    for (const exe of ["/usr/bin/google-chrome", "/usr/bin/chromium"]) {
+    for (const exe of ["/usr/bin/google-chrome", "/usr/bin/chromium", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"]) {
       if (existsSync(exe)) return await chromium.launch({ executablePath: exe });
     }
     log("installation de Chromium…");
@@ -90,6 +90,6 @@ const main = async () => {
 };
 
 main().catch((err) => {
-  log("ignoré, le site reste en mode SPA :", err?.message || err);
-  process.exit(0);
+  log("échec du pré-rendu :", err?.message || err);
+  process.exit(1);
 });

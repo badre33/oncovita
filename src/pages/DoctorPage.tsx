@@ -106,7 +106,7 @@ const consultationSteps = [
 const DoctorPage = () => {
   useEffect(() => {
     applySeo({
-      title: "Dr Malak Rita Hajji, onco-radiothérapeute à Casablanca | Oncovita",
+      title: "Oncologue à Casablanca – Consultation Dr Malak Rita Hajji | Oncovita",
       description:
         "Dr Malak Rita Hajji, onco-radiothérapeute à Casablanca et fondatrice d'Oncovita, centre d'oncologie intégrative, route d'El Jadida. Consultation et prise de rendez-vous.",
       keywords: [
@@ -149,9 +149,8 @@ const DoctorPage = () => {
         addressCountry: "MA",
       },
       geo: { "@type": "GeoCoordinates", latitude: 33.5527948, longitude: -7.6436479 },
-      hasMap: "https://www.google.com/maps?cid=13126018240009745648",
+      hasMap: "https://www.google.com/maps?cid=8005262096987155602",
       sameAs: [
-        "https://www.google.com/maps?cid=13126018240009745648",
         "https://www.youtube.com/watch?v=heNCGUB-Cm4",
       ],
       openingHoursSpecification: [
@@ -239,7 +238,7 @@ const DoctorPage = () => {
                   Oncologue · Fondatrice d'Oncovita
                 </p>
                 <h1 className="font-display text-3xl md:text-5xl text-foreground leading-tight mb-6">
-                  Dr Malak Rita Hajji, onco-radiothérapeute à Casablanca
+                  Consultation d’oncologie à Casablanca – Dr Malak Rita Hajji
                 </h1>
                 <p className="font-body text-muted-foreground text-lg leading-relaxed mb-8">
                   Le Dr Malak Rita Hajji consulte au centre Oncovita, centre d'oncologie intégrative
@@ -252,7 +251,7 @@ const DoctorPage = () => {
                       <Phone size={16} /> Appeler le centre
                     </a>
                   </Button>
-                  <Button variant="outline" size="lg" asChild>
+                  <Button variant="outline" size="lg" className="max-w-full whitespace-normal text-center h-auto min-h-11 py-3" asChild>
                     <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="gap-2">
                       <MessageCircle size={16} /> Prendre rendez-vous sur WhatsApp
                     </a>
@@ -442,8 +441,8 @@ const DoctorPage = () => {
                 qualité de vie pendant le parcours de soins.
               </p>
               <Button variant="link" className="px-0 mt-4" asChild>
-                <Link to="/center" className="gap-2">
-                  Découvrir le parcours de soins <ArrowRight size={16} />
+                <Link to="/soins-de-support" className="gap-2">
+                  Découvrir les soins de support <ArrowRight size={16} />
                 </Link>
               </Button>
               <Button variant="link" className="px-0 mt-1 block" asChild>

@@ -20,8 +20,14 @@
 
 ## Fiches et profils
 
-- [Oncovita sur Google Maps](https://www.google.com/maps?cid=8005262096987155602)
-- [Dr Malak Rita Hajji sur Google Maps](https://www.google.com/maps?cid=13126018240009745648)
+- [Oncovita – Dr Malak Rita Hajji sur Google Maps](https://www.google.com/maps?cid=8005262096987155602)
 - [Podcast L'Instant Santé, Santé Mag Maroc, avec le Dr Malak Rita Hajji](https://www.youtube.com/watch?v=heNCGUB-Cm4)
 - [Instagram Oncovita](https://www.instagram.com/oncovita_/)
 - [LinkedIn Oncovita](https://www.linkedin.com/company/oncovita-ma)
+
+## Versions linguistiques
+
+- ar: [Accueil](https://oncovita.ma/ar), [Consultation](https://oncovita.ma/ar/consultation-oncologie), [Soins de support](https://oncovita.ma/ar/soins-de-support)
+- darija: [Accueil](https://oncovita.ma/darija), [Consultation](https://oncovita.ma/darija/consultation-oncologie), [Soins de support](https://oncovita.ma/darija/soins-de-support)
+- en: [Accueil](https://oncovita.ma/en), [Consultation](https://oncovita.ma/en/oncology-consultation), [Soins de support](https://oncovita.ma/en/supportive-care)
+- es: [Accueil](https://oncovita.ma/es), [Consultation](https://oncovita.ma/es/consulta-oncologica), [Soins de support](https://oncovita.ma/es/cuidados-de-apoyo)
